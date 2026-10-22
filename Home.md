@@ -1,18 +1,14 @@
-# Spectrobes Reforged
+# Spectrobes Reforged Wiki
 
-Spectrobes Reforged is a Minecraft mod inspired by the Spectrobes series.
+Our documentation has moved to the official player guide.
 
-The mod focuses on bringing the experience of fossil excavation, awakening creatures, and exploration into Minecraft.
+## [Open the Spectrobes Reforged Wiki →](https://jvprz.github.io/SpectrobesReforged/)
 
-## Current Spectrobes
+Find installation instructions, fossil locations, awakening mechanics,
+companion management, scanning, mineral effects, and current alpha limitations.
 
-- Komainu
-- Spiko
-- Shakin
+## Official links
 
-More creatures are currently in development.
-
-## Links
-
-- [GitHub Repository](https://github.com/jvprz/SpectrobesReforged)
-- [Twitter / X](https://x.com/SpectrobesMod)
+- [Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/spectrobes-reforged)
+- [Join our Discord community](https://discord.gg/7QkScUWBe9)
+- [Source code and issue tracker](https://github.com/jvprz/SpectrobesReforged)
